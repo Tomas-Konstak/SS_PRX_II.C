@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planéty</title>
+     <style>
+        .karta{background:rgb(159, 148, 148);
+                color: black;
+                 border: 3px solid rgb(19, 18, 18);
+                 padding: 10px;
+                margin: 10px;
+                width: 250px;
+                height: 250px;
+                border-radius:  25px;
+                text-align: center;} 
+        #galeria {display: flex; 
+                gap: 20px; 
+                flex-wrap: wrap;
+                border-radius:  25px;}
+        
+        .fakty { border-radius: 25px;
+            background: solid gray;
+            border: 3px solid black;
+            padding: 10px;}
+        
+        nav { background-color: gray;
+            border: 3px solid black;
+            border-radius: 25px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Planéty slnečnej sústavy</h1>
+    <nav>
+        <a href="../index.html">Základna stránka</a><br>
+        <a href="#fakty">Zaujímavosti o planétach</a><br>
+        <a href="#galeria">Fotky planét</a>
+    </nav>
+
+    <div id="galeria">
+    <div class="karta">
+            <H2>Merkúr</H2>
+            <p>Najmenšia planéta, nachádza sa najbližšie pri slnku</p>
+            <img src="obrazky/markur.jpg" width="100"></img>
+        </div>
+     <div class="karta">
+        <H2>Venusa</H2>
+            <p>Druhá planéta od slnka, výraznej oranžovej farby</p>
+            <img src="obrazky/Venusa.jpg..webp" width="100"></img>
+     </div>
+
+     <div class="karta">
+        <H2>Zem</H2>
+            <p>Tretia planéta od slnka, žijú tu ľudia</p>
+            <img src="obrazky/zem.jpg" width="100"></img>
+     </div>
+
+     <div class="karta">
+        <H2>Mars</H2>
+            <p>Štvrtá planéta od slnka, ževraj odťiaľto pochádzajú muži</p>
+            <img src="obrazky/mars.jfif" width="100"></img>
+     </div>
+
+     <div class="karta">
+        <H2>Jupitér</H2>
+            <p>Najväčšia planéta slnečej sústavy</p>
+            <img src="obrazky/Jupiter.png" width="100"></img>
+     </div>
+
+     <div class="karta">
+        <H2>Saturn</H2>
+            <p>Najmenšia planéta, nachádza sa najbližšie pri slnku</p>
+            <img src="obrazky/saturn.webp" width="100"></img>
+     </div>
+    </div>
+    <h2> </h2>
+    <div id="fakty" class="fakty">
+        <div><h3><p>Zaujímavosti o planétach</p></h3></div>
+        <ul>
+            <li>Planéty delíme na vnútorné a vonkajšie.</li>
+            <ul>
+                <b>Vnútorné</b>
+                <ul><li>Merkúr</li>
+                <li>Venuša</li>
+                <li>Zem</li>
+                <li>Mars</li></ul>
+            </ul>
+
+            <ul>
+                <b>Vonkajšie</b>
+                <ul><li>Jupitér</li>
+                <li>Saturn</li>
+                <li>Urán</li>
+                <li>Neptún</li></ul>
+            </ul><br>
+            <li>Slnečná sústava má 8 planét.</li><br>
+            <li>Na planéte Zem je život.</li>
+
+        </ul>
+    </div>
+    </body>
+    
+    
+</body>
+</html>
